@@ -2,3 +2,4 @@
 "7th commit " 
 "8th commit " 
 "new" 
+"author name" 
