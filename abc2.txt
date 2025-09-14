@@ -1,1 +1,2 @@
 ECHO is on.
+"abbed 2nd commit in abc2.txt" 
