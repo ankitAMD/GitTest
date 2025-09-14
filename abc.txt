@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 "abc3" 
 "added 4th commit " 
 "added 5th commit " 
+=======
+"Hellow woerld" 
+"Abc.txt" 
+>>>>>>> parent of c5c6d9f (added 3rd commit in abc.txt)
