@@ -1,2 +1,4 @@
 "Testing git rm only and 12th commit" 
 "new" 
+"14th commit and hard reset command" 
+"15th commit and mixed reset command" 
