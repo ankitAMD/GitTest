@@ -2,4 +2,9 @@
 "new" 
 "14th commit and hard reset command" 
 "15th commit and mixed reset command" 
+<<<<<<< Updated upstream
 "new feature stash check" 
+=======
+"new testing stash"  
+"new stash_new" 
+>>>>>>> Stashed changes
