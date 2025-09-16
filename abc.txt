@@ -3,3 +3,4 @@
 "14th commit and hard reset command" 
 "15th commit and mixed reset command" 
 "new testing stash"  
+"new stash_new" 
